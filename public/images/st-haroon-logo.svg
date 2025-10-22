@@ -1,0 +1,23 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle for icon -->
+  <circle cx="30" cy="30" r="25" fill="url(#gradient)" stroke="#ffffff" stroke-width="2"/>
+  
+  <!-- Education icon - Graduation cap -->
+  <path d="M30 15L42 20L30 25L18 20L30 15Z" fill="white"/>
+  <path d="M18 20V28C18 32 22 35 30 35C38 35 42 32 42 28V20" stroke="white" stroke-width="2" fill="none"/>
+  <circle cx="44" cy="22" r="2" fill="white"/>
+  <path d="M44 24V30" stroke="white" stroke-width="1.5"/>
+  
+  <!-- Text "St Haroon" -->
+  <text x="65" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2563eb">St Haroon</text>
+  <text x="65" y="42" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748b">Online School</text>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="50%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+  </defs>
+</svg>
